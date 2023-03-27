@@ -6,7 +6,7 @@ Some version changes might require changes to the config.
 First you need to remove the old plugin and install the new plugin including the provider:
 ```bash
 # Using yarn
-yarn remove strapi-plugin-deepl & yarn install strapi-plugin-translate strapi-provider-translate-deepl
+yarn remove strapi-plugin-deepl & yarn add strapi-plugin-translate strapi-provider-translate-deepl
 # Or using npm
 npm uninstall strapi-plugin-deepl & npm add strapi-plugin-translate strapi-provider-translate-deepl
 ```
